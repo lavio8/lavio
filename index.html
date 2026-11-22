@@ -28,6 +28,22 @@ description: 大東建託物件専門の初期費用比較サービス。ご検�
     <link rel="canonical" href="{{ '/' | absolute_url }}" />
     <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
+    <style>
+      .estimate-model {max-width:880px;margin:0 auto;padding:clamp(10px,3vw,24px);color:#14223c;border:1px solid #dfd3bc;border-radius:20px;background:#fff}
+      .estimate-model table {width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;border:1px solid #d9e0e7;border-radius:12px;overflow:hidden}
+      .estimate-model th,.estimate-model td {padding:clamp(7px,2vw,14px);border-bottom:1px solid #d9e0e7;text-align:center;font-size:clamp(.78rem,2.65vw,1.06rem);line-height:1.45}
+      .estimate-model tr > :first-child {width:37%;text-align:left;overflow-wrap:anywhere}
+      .estimate-model tr > :nth-child(2) {background:#eaf3fc}
+      .estimate-model tr > :nth-child(3) {background:#e6f7ec}
+      .estimate-model td {font-variant-numeric:tabular-nums;white-space:nowrap}
+      .estimate-model thead th,.estimate-model tfoot > tr > * {font-weight:800}
+      .estimate-model tfoot > tr > * {border-bottom:0}
+      .estimate-model .estimate-difference {margin:14px 0 0;padding:12px;border-radius:10px;background:#fff0f0;color:#b81724;font-weight:800;text-align:center}
+      .estimate-model .estimate-difference strong {margin-inline-start:.5em;font-size:clamp(1.25rem,4vw,1.7rem)}
+      .estimate-model .estimate-note {margin:12px 0;text-align:center;color:#4b5a69;font-size:.84rem}
+      .estimate-model .estimate-cta {margin:16px 0 0;text-align:center}
+      .estimate-model .estimate-cta .primary-btn {display:inline-flex;background:#087b3f;color:#fff;white-space:normal}
+    </style>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -204,46 +220,25 @@ description: 大東建託物件専門の初期費用比較サービス。ご検�
         </div>
       </section>
 
-      <section class="section cases" id="cases">
+      <section class="section cases" id="cases" aria-labelledby="estimate-heading">
         <div class="section-heading" data-reveal>
-          <p class="eyebrow">Case studies</p>
-          <h2>初期費用の比較事例</h2>
-          <p>ご検討中の大東建託物件でも、申し込む前なら比較できる項目があります。</p>
+          <p class="eyebrow">試算例</p>
+          <h2 id="estimate-heading">初期費用の比較例</h2>
+          <p id="estimate-caption">家賃8万円のモデルケース</p>
         </div>
-        <div class="case-grid">
-          <article class="case-card" data-reveal>
-            <img
-              src="assets/iida-1ldk-estimate.png"
-              alt="長野県飯田市 1LDK 大東建託物件の入居初期費用比較。一般不動産425,047円、らびお308,997円、差額116,050円。"
-              loading="lazy"
-            />
-            <div class="case-caption">
-              <p>長野県飯田市 / 1LDK</p>
-              <strong>差額 116,050円</strong>
-            </div>
-          </article>
-          <article class="case-card featured" data-reveal>
-            <img
-              src="assets/fukui-2dk-estimate.png"
-              alt="福井県福井市 2DK 大東建託物件の入居初期費用比較。一般不動産345,299円、らびお246,849円、差額98,450円。"
-              loading="lazy"
-            />
-            <div class="case-caption">
-              <p>福井県福井市 / 2DK</p>
-              <strong>差額 98,450円</strong>
-            </div>
-          </article>
-          <article class="case-card" data-reveal>
-            <img
-              src="assets/adachi-1ldk-estimate.png"
-              alt="東京都足立区新築 1LDK 大東建託物件の入居初期費用比較。一般不動産892,866円、らびお671,766円、差額221,100円。"
-              loading="lazy"
-            />
-            <div class="case-caption">
-              <p>東京都足立区新築 / 1LDK</p>
-              <strong>差額 221,100円</strong>
-            </div>
-          </article>
+        <div class="estimate-model" data-reveal>
+          <table aria-labelledby="estimate-caption" aria-describedby="estimate-note">
+            <thead><tr><th scope="col">費用の内訳</th><th scope="col">比較見積もり</th><th scope="col">らびお</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">共通の費用</th><td>170,000円</td><td>170,000円</td></tr>
+              <tr><th scope="row">仲介手数料（税込）</th><td>88,000円</td><td>11,000円</td></tr>
+              <tr><th scope="row">任意オプション</th><td>42,900円</td><td>0円</td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row">合計</th><td>300,900円</td><td>181,000円</td></tr></tfoot>
+          </table>
+          <p class="estimate-difference">差額<strong>119,900円</strong></p>
+          <p class="estimate-note" id="estimate-note">※金額は試算です。物件・契約条件により異なります。</p>
+          <p class="estimate-cta"><a class="primary-btn" href="https://lin.ee/6dwYhc3" rel="noopener">LINEで物件URLを送る</a></p>
         </div>
       </section>
 
