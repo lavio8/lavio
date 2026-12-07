@@ -6,7 +6,7 @@ title: "ruumサポートの火災保険は何を補償？家財・賠償責任�
 description: "ruumサポートに含まれる「入居者補償制度」は、火災による家財の損害だけでなく、大家さんや他人への賠償責任なども補償する仕組みです。ただし、補償ごとに金額や条件が異なります。契約前に知っておきたい補償内容と、対象外になるケースを整理します。"
 intro: "ruumサポートに含まれる「入居者補償制度」は、火災による家財の損害だけでなく、大家さんや他人への賠償責任なども補償する仕組みです。ただし、補償ごとに金額や条件が異なります。契約前に知っておきたい補償内容と、対象外になるケースを整理します。"
 date: 2026-11-06 15:59:07 +0900
-updated: 2026-11-06 15:59:07 +0900
+updated: 2026-12-07 19:00:00 +0900
 permalink: /column/ruum-support-insurance/
 toc:
   - label: "まず結論"
@@ -150,7 +150,8 @@ ruumサポートの入居者補償制度は、家財、大家さんへの賠償�
 - [大東建託「火災保険の更新手続き方法を知りたい」](https://faq.kentaku.co.jp/faq_detail.html?id=16)
 
 <section class="article-cta" aria-label="初期費用の見積もり">
-  <h2 id="estimate">初期費用、過去事例では平均約10万円削減</h2>
+  <h2 id="estimate">初期費用、過去事例では平均12万5,000円削減</h2>
+  <p><strong>らびおの仲介手数料は一律11,000円（税込）</strong></p>
   <p>いい部屋ネット直営店や一般の仲介会社と比較した、らびおの過去事例です。気になる大東建託物件のURLをLINEで送るだけで、初期費用を抑えた見積もりを取得できます。</p>
   <div class="article-cta-actions">
     <a class="article-button article-button-primary" href="https://lin.ee/6dwYhc3" rel="noopener">LINEで初期費用を抑えた見積もりを取得する</a>

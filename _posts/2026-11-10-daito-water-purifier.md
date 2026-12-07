@@ -6,7 +6,7 @@ title: "大東建託の物件を借りるとき、浄水器は必須？契約前
 description: "大東建託の部屋を申し込むとき、浄水器やカートリッジの案内を見て「これも契約しないと借りられないの？」と迷うことがあります。入居に必要な手続きと、希望に応じて利用するサービスを分けて確認しましょう。"
 intro: "大東建託の部屋を申し込むとき、浄水器やカートリッジの案内を見て「これも契約しないと借りられないの？」と迷うことがあります。入居に必要な手続きと、希望に応じて利用するサービスを分けて確認しましょう。"
 date: "2026-11-10 12:04:58 +0900"
-updated: "2026-11-10 12:04:58 +0900"
+updated: 2026-12-07 19:00:00 +0900
 permalink: "/column/daito-water-purifier/"
 toc:
   - label: "まず結論"
@@ -108,7 +108,8 @@ faq:
 - [大東建託「浄水器カートリッジを解約したい」](https://faq.kentaku.co.jp/faq_detail.html?id=92)
 
 <section class="article-cta" aria-label="初期費用の見積もり">
-  <h2 id="estimate">初期費用、過去事例では平均約10万円削減</h2>
+  <h2 id="estimate">初期費用、過去事例では平均12万5,000円削減</h2>
+  <p><strong>らびおの仲介手数料は一律11,000円（税込）</strong></p>
   <p>いい部屋ネット直営店や一般の仲介会社と比較した、らびおの過去事例です。気になる大東建託物件のURLをLINEで送るだけで、初期費用を抑えた見積もりを取得できます。</p>
   <div class="article-cta-actions">
     <a class="article-button article-button-primary" href="https://lin.ee/6dwYhc3" rel="noopener">LINEで初期費用を抑えた見積もりを取得する</a>
