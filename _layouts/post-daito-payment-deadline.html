@@ -13,6 +13,7 @@ layout: default
           <span>公開日：<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y年%-m月%-d日' }}</time></span>
           <span>更新日：<time datetime="{{ page.updated | default: page.date | date_to_xmlschema }}">{{ page.updated | default: page.date | date: '%Y年%-m月%-d日' }}</time></span>
         </div>
+        {% include article-inline-cta.html %}
       </header>
 
       <div class="article-content-grid">
@@ -55,5 +56,19 @@ layout: default
         </div>
       </div>
     </article>
+    {% include article-cta.html %}
+    <template id="article-mid-cta-template">{% include article-inline-cta.html %}</template>
+    <script>
+      (function () {
+        const body = document.querySelector('.article-body');
+        const template = document.getElementById('article-mid-cta-template');
+        if (!body || !template || !template.content) return;
+        const headings = Array.from(body.children).filter(node => node.tagName === 'H2');
+        if (headings.length < 4 || body.querySelector('.article-cta, .article-inline-cta')) return;
+        const target = headings.find(node => node.id === 'comparison') ||
+          headings[Math.floor(headings.length / 2)];
+        target.before(template.content.cloneNode(true));
+      })();
+    </script>
   </div>
 </main>
