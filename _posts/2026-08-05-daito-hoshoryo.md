@@ -23,7 +23,7 @@ toc:
   - label: 契約前の確認ポイント
     id: check-points
 related:
-  - title: 大東建託の初期費用はいくら？内訳と相場を元店長が解説
+  - title: 大東建託の初期費用はいくら？内訳と相場を直営店の元店長が解説
     url: /column/daito-shokihiyou/
   - title: 当社が大東建託物件の初期費用を下げられる理由
     url: /column/daito-chukaitesuryo/

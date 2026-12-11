@@ -21,9 +21,9 @@ toc:
   - label: よくある質問
     id: faq-heading
 related:
-  - title: 大東建託の契約に必要な書類は？申込み前の準備を元店長が解説
+  - title: 大東建託の契約に必要な書類は？申込み前の準備を直営店の元店長が解説
     url: /column/daito-required-documents/
-  - title: 大東建託のruumサポートとは？月額1,980円の内容と費用を元店長が解説
+  - title: 大東建託のruumサポートとは？月額1,980円の内容と費用を直営店の元店長が解説
     url: /column/ruum-support/
   - title: 大東建託の契約手続きは全てオンライン？電子契約の流れと紙が必要なケースを解説
     url: /column/daito-contract-online/

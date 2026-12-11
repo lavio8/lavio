@@ -24,9 +24,9 @@ toc:
   - label: "まとめ"
     id: "summary"
 related:
-  - title: "大東建託の初期費用はいくら？内訳と相場を元店長が解説"
+  - title: "大東建託の初期費用はいくら？内訳と相場を直営店の元店長が解説"
     url: "/column/daito-shokihiyou/"
-  - title: "大東建託のruumサポートとは？月額1,980円の内容と費用を元店長が解説"
+  - title: "大東建託のruumサポートとは？月額1,980円の内容と費用を直営店の元店長が解説"
     url: "/column/ruum-support/"
 faq:
   - question: "浄水カートリッジを断っても部屋を借りられますか？"

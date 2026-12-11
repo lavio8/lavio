@@ -24,7 +24,7 @@ toc:
   - label: "まとめ"
     id: "summary"
 related:
-  - title: "大東建託の初期費用はいくら？内訳と相場を元店長が解説"
+  - title: "大東建託の初期費用はいくら？内訳と相場を直営店の元店長が解説"
     url: "/column/daito-shokihiyou/"
   - title: "大東建託の初期費用はクレジットカードで払える？分割払いと注意点を解説"
     url: "/column/daito-initial-cost-credit-card/"

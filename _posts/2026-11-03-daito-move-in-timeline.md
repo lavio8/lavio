@@ -26,11 +26,11 @@ toc:
   - label: まとめ
     id: summary
 related:
-  - title: 大東建託の契約に必要な書類は？申込み前の準備を元店長が解説
+  - title: 大東建託の契約に必要な書類は？申込み前の準備を直営店の元店長が解説
     url: /column/daito-required-documents/
   - title: 大東建託の家賃はいつから発生する？契約開始日と二重家賃を防ぐポイント
     url: /column/daito-contract-start-date/
-  - title: 大東建託の鍵はいつ・どこでもらえる？入居日の受け取り方法を元店長が解説
+  - title: 大東建託の鍵はいつ・どこでもらえる？入居日の受け取り方法を直営店の元店長が解説
     url: /column/daito-key-receiving/
 faq:
   - question: 即入居可なら、申し込んだ当日から住めますか？

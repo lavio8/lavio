@@ -24,11 +24,11 @@ toc:
   - label: "まとめ"
     id: "summary"
 related:
-  - title: "大東建託の契約に必要な書類は？申込み前の準備を元店長が解説"
+  - title: "大東建託の契約に必要な書類は？申込み前の準備を直営店の元店長が解説"
     url: "/column/daito-required-documents/"
   - title: "大東建託の賃貸は申込みから入居まで何日？即入居・空き予定・建築中の違い"
     url: "/column/daito-move-in-timeline/"
-  - title: "大東建託の入居審査は厳しい？元店長が審査のポイントを解説"
+  - title: "大東建託の入居審査は厳しい？直営店の元店長が審査のポイントを解説"
     url: "/column/daito-shinsa/"
 faq:
   - question: "問い合わせや内見予約だけで部屋を押さえられますか？"

@@ -28,9 +28,9 @@ toc:
   - label: "まとめ"
     id: summary
 related:
-  - title: "大東建託のruumサポートとは？月額1,980円の内容と費用を元店長が解説"
+  - title: "大東建託のruumサポートとは？月額1,980円の内容と費用を直営店の元店長が解説"
     url: /column/ruum-support/
-  - title: "大東建託は火災保険料が不要？ruumサポートの入居者補償制度を元店長が解説"
+  - title: "大東建託は火災保険料が不要？ruumサポートの入居者補償制度を直営店の元店長が解説"
     url: /column/daito-fire-insurance/
 faq:
   - question: "家財の損害が出たら、255万円を受け取れますか？"

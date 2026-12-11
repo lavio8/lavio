@@ -255,6 +255,7 @@ body.column-site .article-cta .article-button-primary:focus-visible {
 .article-header h1{font-size:clamp(27px,5.3vw,45px);line-height:1.35;letter-spacing:-.02em;color:white;overflow-wrap:anywhere}
 .article-header .article-intro{background:#ffffff12;color:#eef5fa;border-left-color:#e5c47c;border-radius:0 8px 8px 0}
 .article-header .article-meta{color:#c9d8e4}
+.article-header .article-byline{margin:12px 0 0;color:#e5c47c;font-size:13px;line-height:1.65;font-weight:700}.article-header .article-byline span{white-space:normal}
 .article-header .article-inline-cta{margin-top:20px}
 .article-inline-cta{background:#fff;border:1px solid #d9e2e6;box-shadow:0 8px 26px #10223b09;color:#10223b}
 .article-inline-proof{color:#526274;font-size:13px;font-weight:700}

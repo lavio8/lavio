@@ -25,9 +25,9 @@ toc:
 related:
   - title: 大東建託の保証料はいくら？ハウスリーブの初回・月額保証委託料を解説
     url: /column/daito-hoshoryo/
-  - title: 大東建託の契約に必要な書類は？申込み前の準備を元店長が解説
+  - title: 大東建託の契約に必要な書類は？申込み前の準備を直営店の元店長が解説
     url: /column/daito-required-documents/
-  - title: 大東建託の入居審査は厳しい？元店長が審査のポイントを解説
+  - title: 大東建託の入居審査は厳しい？直営店の元店長が審査のポイントを解説
     url: /column/daito-shinsa/
 faq:
   - question: 家族に保証人を頼めなくても申し込めますか？

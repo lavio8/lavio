@@ -13,8 +13,8 @@ future: false
 
 author:
   name: 小川 裕介
-  role: 元大東建託リーシング店長 / 宅地建物取引士
-  bio: 大東建託リーシング店長としての実務経験をもとに、初期費用や契約手続きの確認ポイントを解説しています。
+  role: 大東建託直営店の元店長 / 宅地建物取引士
+  bio: 大東建託直営店で12年間店長を務めた実務経験をもとに、初期費用や契約手続きの確認ポイントを解説しています。
   image: /representative-ogawa.webp
 
 # 記事末尾CTA。LINE導線を変更する場合はこのURLだけ変更してください。
@@ -33,7 +33,7 @@ defaults:
     values:
       layout: post
       author: 小川 裕介
-      author_role: 元大東建託リーシング店長 / 宅地建物取引士
+      author_role: 大東建託直営店の元店長 / 宅地建物取引士
 
 exclude:
   - Gemfile

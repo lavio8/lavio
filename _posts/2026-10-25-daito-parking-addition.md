@@ -21,7 +21,7 @@ toc:
   - label: よくある質問
     id: faq-heading
 related:
-  - title: 大東建託の初期費用はいくら？内訳と相場を元店長が解説
+  - title: 大東建託の初期費用はいくら？内訳と相場を直営店の元店長が解説
     url: /column/daito-shokihiyou/
   - title: 大東建託の家賃はいつから発生する？契約開始日と二重家賃を防ぐポイント
     url: /column/daito-contract-start-date/

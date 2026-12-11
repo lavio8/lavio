@@ -21,7 +21,7 @@ toc:
   - label: まとめ
     id: summary
 related:
-  - title: 大東建託の初期費用はいくら？内訳と相場を元店長が解説
+  - title: 大東建託の初期費用はいくら？内訳と相場を直営店の元店長が解説
     url: /column/daito-shokihiyou/
   - title: 大東建託物件は内見すべき？内見せずに決める場合の注意点
     url: /column/daito-naiken/

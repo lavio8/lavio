@@ -25,7 +25,7 @@ toc:
   - label: "まとめ"
     id: "summary"
 related:
-  - title: "大東建託の契約に必要な書類は？申込み前の準備を元店長が解説"
+  - title: "大東建託の契約に必要な書類は？申込み前の準備を直営店の元店長が解説"
     url: "/column/daito-required-documents/"
   - title: "大東建託で同居人が増えたら？結婚・出産時の届出とruumの手続き"
     url: "/column/daito-roommate-addition/"
@@ -122,7 +122,7 @@ faq:
 
 ## 関連記事 {#related-heading}
 
-- [大東建託の契約に必要な書類は？申込み前の準備を元店長が解説](https://lavio.jp/column/daito-required-documents/)
+- [大東建託の契約に必要な書類は？申込み前の準備を直営店の元店長が解説](https://lavio.jp/column/daito-required-documents/)
 - [大東建託で同居人が増えたら？結婚・出産時の届出とruumの手続き](https://lavio.jp/column/daito-roommate-addition/)
 - [大東建託の初期費用はいつ払う？申込み前に確認したい支払い期限](https://lavio.jp/column/daito-payment-deadline/)
 
