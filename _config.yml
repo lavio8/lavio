@@ -12,8 +12,8 @@ future: false
 # 独自ドメイン設定済み。GitHub Pages側にもCNAMEを登録してください。
 
 author:
-  name: 小川 裕介
-  role: 大東建託直営店の元店長 / 宅地建物取引士
+  name: らびお運営者
+  role: 大東建託直営店の元店長・宅地建物取引士
   bio: 大東建託直営店で12年間店長を務めた実務経験をもとに、初期費用や契約手続きの確認ポイントを解説しています。
   image: /representative-ogawa.webp
 
@@ -32,8 +32,8 @@ defaults:
       type: posts
     values:
       layout: post
-      author: 小川 裕介
-      author_role: 大東建託直営店の元店長 / 宅地建物取引士
+      author: らびお運営者
+      author_role: 大東建託直営店の元店長・宅地建物取引士
 
 exclude:
   - Gemfile
