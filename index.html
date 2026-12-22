@@ -1,6 +1,17 @@
 ---
 title: 大東建託の初期費用を比較｜仲介手数料11,000円（税込）のらびお
 description: 大東建託物件専門の初期費用比較サービス。ご検討中の大東建託物件のURLをLINEで送るだけで、仲介手数料やオプション費用など比較すべき項目をAIがすぐにお見積りします。
+rabio_faq:
+  - question: "らびおに相談するタイミングはいつですか？"
+    answer: "気になる部屋が決まったら、入居申込みの前に物件のURLをLINEでお送りください。初期費用の見積もりは無料です。らびおでは物件探しや現地での内見同行は行っていません。"
+  - question: "必ず初期費用は下がりますか？"
+    answer: "過去事例では、いい部屋ネット直営店や一般の仲介会社と比較して初期費用を平均12万5,000円抑えられています。ただし物件や申し込み状況によって異なります。"
+  - question: "大東建託物件に申し込み後でも相談できますか？"
+    answer: "相談は可能ですが、申し込み後や契約後は対応できる範囲が狭くなる場合があります。申し込む前の比較がおすすめです。"
+  - question: "LINE追加後に営業されますか？"
+    answer: "こちらからしつこい営業はいたしません。必要な比較内容に対して返信します。"
+  - question: "どの地域でも対応できますか？"
+    answer: "全国対応ですが、一部取り扱い不可の物件もございますので、まずはお問い合わせください。"
 ---
 <!doctype html>
 <html lang="ja">
@@ -59,7 +70,8 @@ description: 大東建託物件専門の初期費用比較サービス。ご検�
           "addressCountry": "JP"
         },
         "areaServed": "JP",
-        "description": "大東建託物件専門の初期費用比較サービス。"
+        "brand": { "@type": "Brand", "name": "らびお" },
+        "description": "株式会社LAVISHが運営する「らびお」は、大東建託物件専門の賃貸仲介サービスです。全国の対象物件でお部屋の仲介手数料は一律11,000円（税込）です。"
       }
     </script>
     <script type="application/ld+json">
@@ -67,30 +79,16 @@ description: 大東建託物件専門の初期費用比較サービス。ご検�
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": [
+          {% for entry in page.rabio_faq %}
           {
             "@type": "Question",
-            "name": "申し込み前でも相談できますか？",
+            "name": {{ entry.question | jsonify }},
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "はい。大東建託物件を申し込む前の段階で、ご検討中の物件URLから初期費用を比較できます。申し込み後や契約後は対応が難しくなる場合があります。"
+              "text": {{ entry.answer | jsonify }}
             }
-          },
-          {
-            "@type": "Question",
-            "name": "相談は無料ですか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "LINEでの初期費用比較とAI見積もりは無料です。こちらからしつこい営業はいたしません。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "必ず初期費用は下がりますか？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "過去事例では、いい部屋ネット直営店や一般の仲介会社と比較して初期費用を平均12万5,000円抑えられています。ただし物件や申し込み状況によって異なります。"
-            }
-          }
+          }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
         ]
       }
     </script>
@@ -237,8 +235,12 @@ description: 大東建託物件専門の初期費用比較サービス。ご検�
             ただし、初期費用のすべてが自由に下がるわけではありません。物件ごとに決まっている費用もあります。一方で、申し込み前であれば、仲介手数料やオプション費用など比較すべき項目があります。
           </p>
           <p>
-            LAVISHでは、ご検討中の大東建託物件のURLをLINEで送っていただくだけで、いい部屋ネット直営店や一般の仲介会社と比較した初期費用をAIがすぐにお見積りします。大東建託物件に直接申し込む前、または他社で申し込みを進める前に、一度比較することで不要な負担を避けられる可能性があります。
+            株式会社LAVISHが運営する「らびお」は、大東建託物件専門の賃貸仲介サービスです。全国の対象物件でお部屋の仲介手数料は<strong>一律11,000円（税込）</strong>です。駐車場手数料などは別途ご確認ください。
           </p>
+          <p>
+            SUUMOやいい部屋ネットで気になる部屋を見つけたら、申込み前に物件のURLをLINEへ。らびおのAIが初期費用を無料で見積もります。
+          </p>
+          <p><a href="{{ '/column/daito-rental-guide/' | relative_url }}#where-to-apply"><u>大東建託の部屋はどこで借りる？ 相談先の選び方</u> →</a></p>
         </article>
       </section>
 
@@ -299,22 +301,12 @@ description: 大東建託物件専門の初期費用比較サービス。ご検�
           <h2>よくある質問</h2>
         </div>
         <div class="faq-list">
-          <details data-reveal open>
-            <summary>必ず初期費用は下がりますか？</summary>
-            <p>過去事例では、いい部屋ネット直営店や一般の仲介会社と比較して初期費用を平均12万5,000円抑えられています。ただし物件や申し込み状況によって異なります。</p>
+          {% for entry in page.rabio_faq %}
+          <details data-reveal{% if forloop.first %} open{% endif %}>
+            <summary>{{ entry.question | escape }}</summary>
+            <p>{{ entry.answer | escape }}</p>
           </details>
-          <details data-reveal>
-            <summary>大東建託物件に申し込み後でも相談できますか？</summary>
-            <p>相談は可能ですが、申し込み後や契約後は対応できる範囲が狭くなる場合があります。申し込む前の比較がおすすめです。</p>
-          </details>
-          <details data-reveal>
-            <summary>LINE追加後に営業されますか？</summary>
-            <p>こちらからしつこい営業はいたしません。必要な比較内容に対して返信します。</p>
-          </details>
-          <details data-reveal>
-            <summary>どの地域でも対応できますか？</summary>
-            <p>全国対応ですが、一部取り扱い不可の物件もございますので、まずはお問い合わせください。</p>
-          </details>
+          {% endfor %}
         </div>
       </section>
 
