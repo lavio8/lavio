@@ -1,0 +1,92 @@
+/* ruum-support only. Bright LAVIO AI palette from rabio-bright.css. */
+body.column-site.ruum-ai-theme {
+  --column-ink: #112e4b;
+  --column-muted: #334f65;
+  --column-paper: #edfaff;
+  --column-line: #cde5ee;
+  --column-gold: #ffdf62;
+  --column-gold-dark: #056fb6;
+  --column-blue: #056fb6;
+  --column-shadow: 0 12px 34px rgba(17,46,75,.07);
+  --ruum-coral: #bf302c;
+  --ruum-green: #00894a;
+  background: var(--column-paper);
+}
+.ruum-ai-theme .column-header { background: rgba(255,255,255,.97); }
+.ruum-ai-theme .column-brand-mark {
+  background: #e43f36; color: #fff; padding-top: 5px;
+  clip-path: polygon(50% 0,100% 38%,92% 38%,92% 100%,8% 100%,8% 38%,0 38%);
+}
+.ruum-ai-theme .column-brand strong { letter-spacing: -.04em; font-weight: 900; }
+body.column-site.ruum-ai-theme .column-nav-cta {
+  background: #00894a; border-radius: 999px; box-shadow: 0 2px #006638;
+}
+.ruum-ai-theme .article-card-main { border-color: #cde5ee; border-radius: 20px; }
+.ruum-ai-theme .article-header {
+  color: var(--column-ink);
+  background: linear-gradient(150deg,#e4f8ff 0%,#f5fcff 60%,#fff 100%);
+  border-bottom-color: #cde5ee;
+}
+.ruum-ai-theme .article-header .article-kicker,
+.ruum-ai-theme .article-header .article-byline { color: #006895; }
+.ruum-ai-theme .article-header h1 { color: #112e4b; }
+.ruum-ai-theme .article-header .article-intro {
+  background: #fff; color: #334f65; border-left-color: #11a7d2;
+}
+.ruum-ai-theme .article-header .article-meta { color: #526a7e; }
+.ruum-ai-theme .toc-card { background: #f2fbff; border-color: #cde5ee; }
+.ruum-ai-theme .toc-title { color: #056fb6; }
+.ruum-ai-theme .toc-card a { color: #24536d; }
+.ruum-ai-theme .article-body > h2,
+.ruum-ai-theme .article-faq h2,
+.ruum-ai-theme .related-articles h2 {
+  color: #07567c; background: #e8f7ff; border-left-color: #09a4d1;
+}
+.ruum-ai-theme .article-body h3 { color: #112e4b; }
+.ruum-ai-theme .article-body th { background: #eaf7ff; color: #112e4b; }
+.ruum-ai-theme .article-faq details { border-color: #cde5ee; }
+.ruum-ai-theme .article-faq details summary::marker { color: #056fb6; }
+.ruum-ai-theme .author-card { background: #f2fbff; border-color: #cde5ee; }
+.ruum-ai-theme .column-footer { background: #fff; }
+.ruum-ai-theme .ruum-conversion-card {
+  margin: 26px 0 40px;
+  padding: clamp(16px,3vw,28px);
+  color: #112e4b;
+  background: linear-gradient(145deg,#e4f8ff,#fff 78%);
+  border: 1px solid #a9dceb;
+  border-radius: 18px;
+  box-shadow: 0 4px 0 #d9f0f8;
+}
+.ruum-ai-theme .ruum-conversion-faq { background: linear-gradient(145deg,#fff6d0,#fff 90%); border-color: #efd78b; box-shadow: 0 4px 0 #faeed0; }
+.ruum-ai-theme .ruum-conversion-heading {
+  display: flex; align-items: center; gap: 12px; justify-content: space-between; margin-bottom: 14px;
+}
+.ruum-ai-theme .ruum-conversion-heading > div { min-width: 0; flex: 1; }
+.ruum-ai-theme .ruum-conversion-heading img { flex: 0 0 auto; width: 96px; height: 96px; object-fit: contain; }
+.ruum-ai-theme .ruum-conversion-card .ruum-conversion-label { margin: 0 0 6px; font-size: 12px; font-weight: 800; color: #056fb6; }
+.ruum-ai-theme .ruum-conversion-card h3 { margin: 0; font-size: clamp(20px,4.5vw,28px); line-height: 1.45; font-weight: 800; }
+.ruum-ai-theme .ruum-conversion-card h3 strong { color: var(--ruum-coral); }
+.ruum-ai-theme .ruum-conversion-card p { margin: 0 0 12px; font-size: 14px; line-height: 1.8; }
+.ruum-ai-theme .ruum-conversion-pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 18px; }
+.ruum-ai-theme .ruum-conversion-pills span { padding: 4px 9px; background: #fff; border: 1px solid #cde5ee; border-radius: 999px; font-size: 12px; font-weight: 750; }
+body.column-site.ruum-ai-theme .article-body a.ruum-line-button {
+  display: flex; min-height: 52px; padding: 12px 15px; gap: 8px; justify-content: center; align-items: center;
+  color: #fff; background: var(--ruum-green); text-align: center; text-decoration: none;
+  border-radius: 999px; box-shadow: 0 3px #006638; font-size: 15px; line-height: 1.5; font-weight: 800;
+}
+body.column-site.ruum-ai-theme .article-body a.ruum-line-button:hover { background: #007b43; }
+.ruum-ai-theme .ruum-conversion-card .ruum-conversion-note { margin: 14px 0 0; font-size: 12px; color: #526a7e; line-height: 1.68; }
+.ruum-ai-theme .ruum-conversion-card .ruum-check-title { margin: 14px 0 6px; font-weight: 800; color: #056fb6; }
+.ruum-ai-theme .ruum-checklist { list-style: none; padding: 0; margin: 0 0 16px; }
+.ruum-ai-theme .ruum-checklist li { position: relative; margin: 6px 0; padding: 8px 10px 8px 30px; background: #fff; border: 1px solid #e2e9e8; border-radius: 8px; font-size: 13px; line-height: 1.6; }
+.ruum-ai-theme .ruum-checklist li::before { content: "✓"; position: absolute; left: 10px; color: #00894a; font-weight: 800; }
+.ruum-ai-theme .ruum-mobile-break { display: none; }
+@media(max-width: 480px) {
+  .ruum-ai-theme .ruum-conversion-card { padding: 16px 12px; }
+  .ruum-ai-theme .ruum-conversion-heading { gap: 6px; }
+  .ruum-ai-theme .ruum-conversion-heading img { width: 70px; height: 70px; }
+  .ruum-ai-theme .ruum-conversion-card h3 { font-size: 20px; }
+  .ruum-ai-theme .ruum-mobile-break { display: inline; }
+  body.column-site.ruum-ai-theme .article-body a.ruum-line-button { font-size: 14px; }
+}
+@media(prefers-reduced-motion:reduce) { .ruum-ai-theme * { scroll-behavior: auto; } }
