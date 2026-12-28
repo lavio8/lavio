@@ -14,7 +14,7 @@ layout: default
           <span>公開日：<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y年%-m月%-d日' }}</time></span>
           <span>更新日：<time datetime="{{ page.updated | default: page.date | date_to_xmlschema }}">{{ page.updated | default: page.date | date: '%Y年%-m月%-d日' }}</time></span>
         </div>
-        {% include article-inline-cta.html %}
+        {% unless page.hide_header_cta %}{% include article-inline-cta.html %}{% endunless %}
       </header>
 
       <div class="article-content-grid">

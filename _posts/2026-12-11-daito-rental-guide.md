@@ -151,6 +151,7 @@ AI自動見積もりの対象は、いい部屋ネットでDK SELECTマークの
 - [申込みから入居まで何日？](/column/daito-move-in-timeline/)
 - [スマホで進める契約手続き](/column/daito-contract-online/)
 - [鍵はいつ、どこでもらえる？](/column/daito-key-receiving/)
+- [DKロックの使い方と入居時の注意点](/column/daito-dk-lock/)
 
 ## まとめ｜大東建託の賃貸は申込み前の比較が大切 {#summary}
 
