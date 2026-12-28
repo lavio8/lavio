@@ -6,7 +6,7 @@ date: 2026-12-28 13:10:00 +0900
 updated: 2026-12-28 13:14:00 +0900
 permalink: /column/daito-dk-lock/
 hide_header_cta: true
-image: /assets/daito-dk-lock-rabio.webp
+image: /assets/daito-dk-lock-rabio-title.webp
 toc:
   - label: "まず結論：DKロックとは"
     id: conclusion
@@ -47,7 +47,7 @@ faq:
 **大東建託のDKロックは、従来のような物理キーを持ち歩かずに暮らせる電子キーです。**
 
 <figure style="margin: 1.1rem 0;">
-  <img src="{{ '/assets/daito-dk-lock-rabio.webp' | relative_url }}" alt="大東建託のDKロックの玄関錠をAIらびおが紹介するイラスト" width="1536" height="1024" style="display:block;width:100%;height:auto;border-radius:12px;" loading="eager">
+  <img src="{{ '/assets/daito-dk-lock-rabio-title.webp' | relative_url }}" alt="大東建託のDKロックの玄関錠をAIらびおが紹介するイラスト" width="1536" height="1024" style="display:block;width:100%;height:auto;border-radius:12px;" loading="eager">
   <figcaption style="font-size:0.85rem;margin-top:0.5rem;">DKロックのイメージイラスト（実際の機器写真をもとに制作）</figcaption>
 </figure>
 
