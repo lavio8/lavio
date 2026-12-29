@@ -5,6 +5,8 @@ layout: default
 {% include ruum-line-cta.html placement="conclusion" %}
 {% endcapture %}
 {% assign ruum_content = content | replace: '<!-- ruum-line-cta -->', ruum_line_cta %}
+{% assign ruum_reference_parts = ruum_content | split: '<!-- ruum-references -->' %}
+{% assign ruum_content = ruum_reference_parts[0] %}
 <main id="main-content" class="article-page">
   <div class="article-container">
     {% include breadcrumbs.html %}
@@ -75,6 +77,12 @@ layout: default
               <li><a href="{{ item.url | relative_url }}">{{ item.title }}<span aria-hidden="true"> →</span></a></li>
               {% endfor %}
             </ul>
+          </section>
+          {% endif %}
+
+          {% if ruum_reference_parts[1] %}
+          <section class="ruum-references" aria-label="参考">
+            {{ ruum_reference_parts[1] }}
           </section>
           {% endif %}
         </div>

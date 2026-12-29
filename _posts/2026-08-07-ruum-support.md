@@ -204,8 +204,10 @@ faq:
 
 ※料金や制度は変更される場合があります。申込日と実際の契約条件を確認し、最新の見積書を基準にしてください。
 
+<!-- ruum-references -->
+
 **参考：**
 
-- [大東建託「火災保険の内容を知りたい」](https://faq.kentaku.co.jp/faq_detail.html?id=15)
-- [大東建託「家賃の支払い方法について知りたい／変更したい」](https://faq.kentaku.co.jp/faq_detail.html?id=419)
-- [ruum「アプリでできること」](https://www.ruum.me/shop/pages/intro_application.aspx)
+- [大東建託「火災保険の内容を知りたい」](https://faq.kentaku.co.jp/faq_detail.html?id=15){:target="_blank" rel="noopener noreferrer"}
+- [大東建託「家賃の支払い方法について知りたい／変更したい」](https://faq.kentaku.co.jp/faq_detail.html?id=419){:target="_blank" rel="noopener noreferrer"}
+- [ruum「アプリでできること」](https://www.ruum.me/shop/pages/intro_application.aspx){:target="_blank" rel="noopener noreferrer"}
