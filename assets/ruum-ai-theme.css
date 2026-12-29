@@ -115,3 +115,23 @@ body.column-site.ruum-ai-theme .article-body a.ruum-line-button:hover { backgrou
   outline: 3px solid #06c755;
   outline-offset: 4px;
 }
+
+/* Compact reading and related links, scoped to the ruum article. */
+.ruum-ai-theme .article-body .ruum-faq-lead { margin: 10px 0 4px; color: #112e4b; line-height: 1.5; }
+.ruum-ai-theme .article-body .ruum-faq-detail { margin: 0 0 4px; line-height: 1.65; }
+.ruum-ai-theme .article-body .ruum-note-list { margin: 12px 0; padding-left: 1.3em; }
+.ruum-ai-theme .article-body .ruum-note-list li { margin: 4px 0; }
+.ruum-ai-theme .ruum-conversion-faq { margin-bottom: 18px; }
+.ruum-ai-theme .ruum-related-groups { margin: 18px 0 32px; }
+.ruum-ai-theme .ruum-related-groups h2 {
+  font-size: clamp(20px, 4.5vw, 25px); margin: 0 0 12px; line-height: 1.5; color: #07567c;
+}
+.ruum-ai-theme .ruum-related-group {
+  background: #f2fbff; border: 1px solid #cde5ee; border-radius: 12px; margin: 10px 0; padding: 15px;
+}
+.ruum-ai-theme .ruum-related-group h3 { color: #07567c; margin: 0 0 5px; font-size: 16px; line-height: 1.5; }
+.ruum-ai-theme .ruum-related-group p { color: #526a7e; font-size: 13px; line-height: 1.6; margin: 0 0 8px; }
+.ruum-ai-theme .ruum-related-group ul { list-style: none; margin: 0; padding: 0; }
+.ruum-ai-theme .ruum-related-group li { border-top: 1px solid #cde5ee; margin: 0; }
+.ruum-ai-theme .ruum-related-group li a { display: block; padding: 10px 0; font-size: 14px; line-height: 1.5; text-decoration: none; }
+.ruum-ai-theme .ruum-related-group li a:hover { text-decoration: underline; }

@@ -39,11 +39,30 @@ layout: default
             {% for item in page.faq %}
             <details {% if forloop.first %}open{% endif %}>
               <summary>{{ item.question }}</summary>
-              <p>{{ item.answer }}</p>
+              {% if item.lead and item.detail %}
+              <p class="ruum-faq-lead"><strong>{{ item.lead }}</strong></p>
+              <p class="ruum-faq-detail">{{ item.detail }}</p>
+              {% else %}<p>{{ item.answer }}</p>{% endif %}
             </details>
             {% endfor %}
           </section>
           {% include ruum-line-cta.html placement="faq" %}
+          {% if page.related_groups %}
+          <section class="ruum-related-groups" aria-labelledby="ruum-related-heading">
+            <h2 id="ruum-related-heading">大東建託の契約前後に、あわせて読みたい記事</h2>
+            {% for group in page.related_groups %}
+            <div class="ruum-related-group">
+              <h3>{{ group.title }}</h3>
+              <p>{{ group.catch }}</p>
+              <ul>
+              {% for item in group.links %}
+                <li><a href="{{ item.url | relative_url }}">{{ item.title }}<span aria-hidden="true"> →</span></a></li>
+              {% endfor %}
+              </ul>
+            </div>
+            {% endfor %}
+          </section>
+          {% endif %}
           {% endif %}
 
           {% if page.faq_before_summary %}{{ article_parts[1] }}{% endif %}{% include author.html %}

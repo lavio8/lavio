@@ -9,11 +9,16 @@
     </div>
     <img src="{{ '/assets/rabio-check.webp' | relative_url }}" width="112" height="112" alt="" loading="lazy" decoding="async">
   </div>
-  <p>ruumサポート（月額1,980円）の扱いは変わらなくても、仲介手数料は別の費用です。申込み前のDK SELECT物件なら、らびおの見積もりと比較できます。</p>
-  <p>物件詳細URLや見積書のスクリーンショットをLINEで送るだけ。初期費用の差額と、IT重説（45分目安）の空き枠を確認できます。</p>
+  <p><strong>ruumサポート（月額1,980円）の扱いが同じでも、仲介手数料は一律11,000円（税込）にできます。</strong></p>
+  <p>申込み前のDK SELECT物件なら、らびおの見積もりと比較できます。</p>
+  <p>物件詳細URLか見積書のスクショをLINEに送るだけ。</p>
+  <p>初期費用の差額と、IT重説45分の空き枠を確認できます。</p>
   <div class="ruum-conversion-pills" aria-label="らびおの特徴"><span>仲介11,000円</span><span>IT重説45分目安</span><span>来店・書類郵送ゼロ※</span></div>
   <a class="ruum-line-button" href="{{ site.cta_url }}" rel="noopener">LINEで差額・IT重説の空き枠を確認 <span aria-hidden="true">→</span></a>
-  <p class="ruum-conversion-note">※AI自動見積もりは「いい部屋ネット」のDK SELECT付き物件詳細URLが対象です。SUUMOのURLは対象外。見積書は担当者が確認します。郵送ゼロは電子契約に対応する個人契約の場合です。法人契約や保証人が必要な契約などでは追加手続きが必要になる場合があります。</p>
+  <ul class="ruum-conversion-note ruum-note-list">
+    <li>AI自動見積もり：いい部屋ネットのDK SELECT付き物件詳細URLが対象（SUUMOは対象外）。見積書は担当者が確認します。</li>
+    <li>郵送ゼロは電子契約に対応する個人契約の場合。法人・保証人が必要な契約などは追加手続きが必要な場合があります。</li>
+  </ul>
 </section>
 {% else %}
 <section class="ruum-conversion-card ruum-conversion-faq" aria-labelledby="ruum-cta-faq-title">
@@ -24,15 +29,21 @@
     </div>
     <img src="{{ '/assets/rabio-concierge.webp' | relative_url }}" width="112" height="112" alt="" loading="lazy" decoding="async">
   </div>
-  <p>ruumサポートが同じでも、仲介手数料は異なることがあります。らびおはDK SELECT物件の仲介手数料が一律11,000円（税込）。元大東建託リーシング直営店店長の宅建士が契約をサポートします。</p>
+  <p><strong>ruumサポートはそのままでも、らびおの仲介手数料は一律11,000円（税込）。</strong></p>
+  <p>元大東建託リーシング直営店店長の宅建士が契約をサポートします。</p>
   <p class="ruum-check-title">LINEへ送るもの</p>
   <ul class="ruum-checklist">
     <li>いい部屋ネットのDK SELECTマーク付き物件詳細URL</li>
     <li>他社の見積書スクリーンショット（お持ちの場合）</li>
     <li>入居希望日と、IT重説の希望日時（決まっていれば）</li>
   </ul>
-  <p>初期費用の差額と、IT重説の45分枠の空き状況を確認します。対象となる個人契約では、必要な説明と電子契約をスマートフォンで進められ、来店・書類の郵送は不要です。</p>
+  <p>初期費用の差額と、IT重説45分の空き枠を無料で確認できます。</p>
+  <p>電子契約対応の個人契約なら、スマホで手続きでき、来店・書類の郵送は不要です。</p>
+  <ul class="ruum-conversion-note ruum-note-list">
+    <li>SUUMOのURLはAI自動見積もり対象外。同じ物件をいい部屋ネットで探してください。</li>
+    <li>見積書は担当者が確認します。個人情報は隠して構いません。</li>
+    <li>取扱いできない物件や紙の書類が必要な契約もあります。申込済みの場合は重複申込みをせず、手続き状況をお知らせください。</li>
+  </ul>
   <a class="ruum-line-button" href="{{ site.cta_url }}" rel="noopener">LINEで差額・IT重説の空き枠を確認 <span aria-hidden="true">→</span></a>
-  <p class="ruum-conversion-note">見積もり・比較は無料です。SUUMOのURLはAI自動見積もりの対象外です。同じ物件をいい部屋ネットで探してください。見積書のスクリーンショットは担当者が確認します（個人情報は隠して構いません）。取扱いできない物件や、紙の書類が必要な契約もあります。すでに申込済みの場合は、重複申込みをせず手続き状況をお知らせください。</p>
 </section>
 {% endif %}
