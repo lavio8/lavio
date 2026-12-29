@@ -90,3 +90,28 @@ body.column-site.ruum-ai-theme .article-body a.ruum-line-button:hover { backgrou
   body.column-site.ruum-ai-theme .article-body a.ruum-line-button { font-size: 14px; }
 }
 @media(prefers-reduced-motion:reduce) { .ruum-ai-theme * { scroll-behavior: auto; } }
+
+/* Approved visual CTA, only on the ruum support guide. */
+.ruum-ai-theme .article-body .ruum-visual-cta {
+  display: block;
+  width: 100%;
+  max-width: 630px;
+  margin: 24px auto 14px;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: 0 4px 16px rgba(17,46,75,.08);
+}
+.ruum-ai-theme .article-body .ruum-visual-cta img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+.ruum-ai-theme .article-body .ruum-visual-cta + .ruum-conversion-first {
+  margin-top: 14px;
+}
+.ruum-ai-theme .article-body .ruum-visual-cta:focus-visible {
+  outline: 3px solid #06c755;
+  outline-offset: 4px;
+}
