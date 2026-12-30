@@ -1,0 +1,55 @@
+/* Opt-in editorial palette; only posts with article_bright_theme use it. */
+body.column-site.article-bright-theme {
+  --column-ink:#17374d;
+  --column-muted:#486477;
+  --column-paper:#f3faff;
+  --column-gold:#ffdc70;
+  --column-gold-dark:#07688d;
+  --column-blue:#086f9c;
+  --column-line:#d4e7ef;
+  --column-shadow:0 10px 28px #224f7110;
+  background:var(--column-paper);
+}
+.article-bright-theme .column-header {background:rgba(255,255,255,.98);border-bottom-color:#d4e7ef}
+.article-bright-theme .column-brand-mark {background:#e43f36;color:#fff;clip-path:polygon(50% 0,100% 38%,92% 38%,92% 100%,8% 100%,8% 38%,0 38%);padding-top:5px}
+.article-bright-theme .column-brand strong {letter-spacing:-.04em;font-weight:900}
+body.column-site.article-bright-theme .column-nav-cta {background:#00894a;border-radius:999px;box-shadow:0 2px #006638}
+.article-bright-theme .article-card-main {border-color:#d4e7ef;border-radius:20px;box-shadow:var(--column-shadow)}
+.article-bright-theme .article-header {background:linear-gradient(145deg,#e0f6ff 0%,#f5fcff 68%,#fff);color:#17374d;border-bottom-color:#d4e7ef}
+.article-bright-theme .article-header .article-kicker {display:flex;align-items:center;gap:9px;color:#09678e;letter-spacing:.05em}
+.article-bright-theme .article-header .article-kicker::before {content:"";width:34px;height:34px;background:url('/assets/images/favicon.png') center/contain no-repeat;flex:0 0 34px}
+.article-bright-theme .article-header h1 {color:#17374d}
+.article-bright-theme .article-header .article-byline {color:#07688d}
+.article-bright-theme .article-header .article-intro {background:#fff;border-left-color:#16a4c9;color:#294d63;border-radius:0 12px 12px 0}
+.article-bright-theme .article-header .article-meta {color:#486477}
+.article-bright-theme .toc-card {background:#f2fbff;border-color:#d4e7ef}
+.article-bright-theme .toc-title {color:#07688d}
+.article-bright-theme .toc-card a {color:#315a70}
+.article-bright-theme .article-body {color:#17374d;line-height:1.9}
+.article-bright-theme .article-body > h2,.article-bright-theme .article-faq h2,.article-bright-theme .related-articles h2 {background:#e6f6fc;color:#075d7e;border-left-color:#16a4c9;border-radius:0 10px 10px 0}
+.article-bright-theme .article-body h3 {color:#17374d}
+.article-bright-theme .article-body blockquote {background:#f3faff;color:#315568;border-left-color:#16a4c9;border-radius:0 10px 10px 0}
+.article-bright-theme .article-body th {background:#e6f6fc;color:#17374d}
+.article-bright-theme .article-body tr:nth-child(even) td {background:#f7fbfd}
+.article-bright-theme .article-body a:not(.article-inline-button):not(.article-button):not(.ruum-line-button) {color:#086f9c}
+.article-bright-theme .article-faq details {border:1px solid #d4e7ef;border-radius:10px;background:#fff;margin:8px 0;padding:0 12px}
+.article-bright-theme .article-faq details:first-of-type {border:1px solid #d4e7ef}
+.article-bright-theme .article-faq details summary::marker {color:#086f9c}
+.article-bright-theme .author-card {background:#f2fbff;border-color:#d4e7ef}
+.article-bright-theme .related-articles li {border:1px solid #d4e7ef;border-radius:10px;background:#f7fbfd;padding:0 12px}
+.article-bright-theme .article-inline-cta {background:linear-gradient(135deg,#eafbf3,#fff);border-color:#b4dfc8;border-radius:16px;box-shadow:0 4px 0 #e0f2e8;color:#17374d}
+.article-bright-theme .article-inline-eyebrow {color:#087b3f;font-weight:800;font-size:13px}
+.article-bright-theme .article-inline-cta h3 {margin:6px 0 10px;color:#17374d}
+body.column-site.article-bright-theme .article-inline-button,body.column-site.article-bright-theme .article-cta .article-button-primary {background:#00894a;border-radius:999px;color:white;box-shadow:0 2px #006638}
+.article-bright-theme .article-cta {background:linear-gradient(145deg,#eaf8ff,#fff);border:1px solid #cde6ef;color:#17374d;border-radius:18px;box-shadow:var(--column-shadow)}
+.article-bright-theme .article-cta-eyebrow {color:#07688d}
+.article-bright-theme .article-cta p:not(.article-cta-eyebrow) {color:#315568}
+.article-bright-theme .article-button-secondary {border-color:#b6d5e2;color:#17374d;background:#fff}
+.article-bright-theme .column-footer {background:#fff}
+@media(max-width:480px) {
+  .article-bright-theme .article-header {padding:22px 16px;}
+  .article-bright-theme .article-header h1 {font-size:26px;line-height:1.45}
+  .article-bright-theme .article-body {padding:22px 16px 32px;font-size:16px}
+  .article-bright-theme .article-body > h2,.article-bright-theme .article-faq h2,.article-bright-theme .related-articles h2 {font-size:21px}
+  .article-bright-theme .article-cta-actions {flex-direction:column}
+}

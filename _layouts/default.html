@@ -28,6 +28,7 @@
     <meta name="twitter:image" content="{{ og_image_url }}" />
     <link rel="stylesheet" href="{{ '/column.css' | relative_url }}?v=20261207" />
     {% if page.ruum_ai_theme %}<link rel="stylesheet" href="{{ '/assets/ruum-ai-theme.css' | relative_url }}?v=20261229-3" />{% endif %}
+    {% if page.article_bright_theme %}<link rel="stylesheet" href="{{ '/assets/article-bright-theme.css' | relative_url }}?v=20261230" />{% endif %}
     {% if page.collection == 'posts' %}
     <script type="application/ld+json">
       {
@@ -99,7 +100,7 @@
     </script>
     {% endif %}
   </head>
-  <body class="column-site{% if page.ruum_ai_theme %} ruum-ai-theme{% endif %}">
+  <body class="column-site{% if page.ruum_ai_theme %} ruum-ai-theme{% endif %}{% if page.article_bright_theme %} article-bright-theme{% endif %}">
     <a class="skip-link" href="#main-content">本文へ移動</a>
     {% include site-header.html %}
     {{ content }}
