@@ -52,6 +52,11 @@ faq:
 
 大東建託の物件では、物理キーのメモリーキーや、DKロック、オペロなどが使われています。
 
+<figure style="margin:18px auto 22px;max-width:740px;">
+  <img src="/assets/daito-key-types-rabio.webp" alt="AIらびおがDKロックと、青い鍵3本・黄色い鍵1本のメモリーキーを比較しているイメージイラスト" width="1536" height="1024" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:14px;" />
+  <figcaption style="font-size:12px;color:#486477;margin-top:7px;">代表的なDKロックとメモリーキーのイメージ。オペロなどの方式もあります。</figcaption>
+</figure>
+
 | 鍵の種類 | 受け取り・入室方法 |
 |---|---|
 | メモリーキー（物理キー） | 原則契約開始日以降、指定された大東建託パートナーズ事務所で受取 |
